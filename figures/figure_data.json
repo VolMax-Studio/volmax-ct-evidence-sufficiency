@@ -1,0 +1,144 @@
+{
+ "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+ "environment": {
+  "arb_precision_bits": 100,
+  "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+  "flint_c_library": "3.6.0",
+  "float_format": "IEEE-754 binary64 (hex-float contract values)",
+  "python": "3.12.3 (main, Nov 25 2026, 18:13:16) [GCC 13.3.0]",
+  "python_flint": "0.9.0"
+ },
+ "fig1": {
+  "band_halfwidth_A": 0.138,
+  "case": "case3_nonunique_states_one_decision",
+  "certified_lower_bound_A": 0.238265004336487,
+  "max_abs_residual_mA": [
+   83.97432242417224,
+   136.00000000012713,
+   136.00000000028166
+  ],
+  "max_primary_difference_A": 0.15131140926460773,
+  "n_leaves": 54,
+  "verdict": "CERTIFIED_TRIP",
+  "witnesses": [
+   {
+    "I_A": 27.487890045913375,
+    "XR": 11.316100723973351,
+    "alpha_rad": 3.137614493442188,
+    "margin_enclosure_A": [
+     2.5025582681578475,
+     2.5025582681579537
+    ],
+    "tag": "TRIP",
+    "x0": 0.048251984413144454
+   },
+   {
+    "I_A": 27.42605678206515,
+    "XR": 8.259397147603542,
+    "alpha_rad": 3.1373589134471698,
+    "margin_enclosure_A": [
+     2.4453949848712364,
+     2.4453949848713425
+    ],
+    "tag": "MIN_MARGIN_STATE",
+    "x0": 0.27290072517935027
+   },
+   {
+    "I_A": 27.52147778760774,
+    "XR": 6.323790576109031,
+    "alpha_rad": 3.1366310730392533,
+    "margin_enclosure_A": [
+     2.548086206959073,
+     2.548086206959179
+    ],
+    "tag": "MAX_MARGIN_STATE",
+    "x0": 0.07719131876045097
+   }
+  ]
+ },
+ "fig2": {
+  "band_halfwidth_A": 0.138,
+  "case": "case4b_tight_bounds_certified",
+  "certified_lower_bound_A": 0.145515022844969,
+  "domain": {
+   "I": [
+    21.954670422420428,
+    27.954670422420428
+   ],
+   "XR": [
+    18.54766956318749,
+    27.821504344781232
+   ],
+   "alpha": [
+    0.0,
+    6.283185307179587
+   ],
+   "ik": [
+    0.5,
+    0.5
+   ],
+   "kappa": [
+    4.0,
+    4.0
+   ],
+   "x0": [
+    -0.1,
+    0.1
+   ],
+   "x0b": [
+    -0.1,
+    0.1
+   ]
+  },
+  "max_abs_primary_minus_secondary_A": 28.12763278817429,
+  "max_fc_of_simulated_witness_A": 26.006814473299794,
+  "n": 64,
+  "n_leaves": 394,
+  "nobs": 24,
+  "verdict": "CERTIFIED_TRIP",
+  "witness_margin_enclosure_A": [
+   1.0068144732997408,
+   1.0068144732998465
+  ],
+  "witness_theta": [
+   24.95729925014035,
+   23.07841025131971,
+   3.806950921397574,
+   0.02786564040245353
+  ]
+ },
+ "fig3": {
+  "case": "case6_R2_exact_ADC_conflict",
+  "lsb_A": 0.046,
+  "max_abs_residual_LSB": [
+   0.49864803033689253,
+   0.4937426246985657
+  ],
+  "max_primary_difference_A": 0.045882686934092476,
+  "verdict": "DEMONSTRATED_CONFLICT",
+  "witnesses": [
+   {
+    "I_A": 20.40428960683413,
+    "XR": 17.36827869326922,
+    "alpha_rad": 5.516620992585227,
+    "margin_enclosure_A": [
+     0.004617081702547086,
+     0.0046170817026084795
+    ],
+    "tag": "theta_A (R2, TRIP side)",
+    "x0": 0.7264078065971655
+   },
+   {
+    "I_A": 20.42360617174764,
+    "XR": 16.959265227047627,
+    "alpha_rad": 5.516827448258332,
+    "margin_enclosure_A": [
+     -0.004981584967548638,
+     -0.004981584967487243
+    ],
+    "tag": "theta_B (R2, NO_TRIP side)",
+    "x0": 0.7257860690643976
+   }
+  ]
+ }
+}

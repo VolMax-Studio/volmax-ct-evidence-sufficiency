@@ -1,0 +1,379 @@
+{
+ "rows": [
+  {
+   "mech": "BAND",
+   "channel": "A",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "A",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "A",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "B",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "B",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "B",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "L",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "L",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "BAND",
+   "channel": "L",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "A",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "A",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "A",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel A: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "B",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "B",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "B",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel B: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "L",
+   "pos": "nobs+1",
+   "index": 9,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "L",
+   "pos": "middle",
+   "index": 12,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 12 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  },
+  {
+   "mech": "ADC",
+   "channel": "L",
+   "pos": "n",
+   "index": 16,
+   "digests_recomputed_and_valid": true,
+   "s05_verdict": "INVALID_RECEIPT",
+   "s05_accepted": false,
+   "s05_stage": [
+    "schema"
+   ],
+   "s05_error": "schema: channel L: observation declared at index 16 > nobs=8 (observation contract: every entry after nobs must be null)",
+   "numerics_tripwire_hits": [],
+   "s04_verdict": "INDETERMINATE",
+   "s04_accepted": true,
+   "control_null_verdict": "INDETERMINATE",
+   "control_null_accepted": true,
+   "pass": true
+  }
+ ],
+ "all_channels": {
+  "s05_verdict": "INVALID_RECEIPT",
+  "s05_stage": [
+   "schema"
+  ],
+  "s05_error": "schema: channel A: observation declared at index 9 > nobs=8 (observation contract: every entry after nobs must be null)",
+  "hits": [],
+  "s04_verdict": "INDETERMINATE",
+  "s04_accepted": true,
+  "digests_valid": true
+ },
+ "boundary_at_nobs": {
+  "verdict": "INDETERMINATE",
+  "accepted": true,
+  "note": "observation 1000.0 declared AT index nobs is within the contract (it is evaluated; here the tree is one FRONTIER leaf so the verdict is INDETERMINATE)"
+ },
+ "historical_certified_redeclared": {
+  "n": 64,
+  "nobs": 63,
+  "declared_contradictory_index": 64,
+  "s04_verdict": "CERTIFIED_TRIP",
+  "s04_claim": "CERTIFIED_TRIP",
+  "s04_accepted": true,
+  "s05_verdict": "INVALID_RECEIPT",
+  "s05_stage": [
+   "schema"
+  ],
+  "hits": [],
+  "note": "S0.4 evaluates only k<=nobs, so the declared contradictory observation at index n is invisible to every S0.4 verdict.  S0.5 refuses the contract at the schema stage."
+ },
+ "n_cases": 18,
+ "n_pass": 18,
+ "pass": true
+}

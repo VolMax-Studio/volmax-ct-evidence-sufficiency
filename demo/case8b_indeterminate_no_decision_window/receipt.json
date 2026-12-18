@@ -1,0 +1,107 @@
+{
+ "contract": {
+  "channels": {
+   "A": {
+    "e": "0x1.1a9fbe76c8b44p-3",
+    "z": [
+     "0x1.685ac59697574p-6",
+     "-0x1.4daac7499e6e1p+2",
+     "-0x1.28ac047d09290p+3",
+     "-0x1.889c4d085637bp+3",
+     "-0x1.bdd2d98a7c4d2p+3",
+     "-0x1.c6e182630e98ap+3",
+     "-0x1.a7886240f8911p+3",
+     "-0x1.5cda559a92b98p+3",
+     "-0x1.d83acc47b8255p+2",
+     "-0x1.65835bd74a9c7p+1",
+     "0x1.69cdf2f8338dfp+1",
+     "0x1.1ee4c949d1ffbp+3",
+     "0x1.f2b130d2718f6p+3",
+     "0x1.63a7802a84ad3p+4",
+     "0x1.ceaf1bc883b3bp+4",
+     "0x1.190fc414e7c52p+5",
+     "0x1.464cad5d17a21p+5",
+     "0x1.6c089e6fb34d2p+5",
+     "0x1.8a9993c4e19c1p+5",
+     "0x1.9e70f42650002p+5",
+     "0x1.a994c4195a23dp+5",
+     "0x1.a882d2e3512c8p+5",
+     "0x1.9d89c0fcaa81fp+5",
+     "0x1.86b1480142c71p+5",
+     "0x1.65bfdd1872aa4p+5"
+    ]
+   }
+  },
+  "decision": "FC_CW",
+  "domain": {
+   "I": [
+    "0x1.e000000000000p+3",
+    "0x1.4000000000000p+5"
+   ],
+   "XR": [
+    "0x1.4000000000000p+2",
+    "0x1.e000000000000p+4"
+   ],
+   "alpha": [
+    "0x0.0p+0",
+    "0x1.921fb54442d19p+2"
+   ],
+   "ik": [
+    "0x1.0000000000000p-1",
+    "0x1.0000000000000p-1"
+   ],
+   "kappa": [
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p+2"
+   ],
+   "x0": [
+    "-0x1.0000000000000p-1",
+    "0x1.0000000000000p-1"
+   ],
+   "x0b": [
+    "-0x1.0000000000000p-1",
+    "0x1.0000000000000p-1"
+   ]
+  },
+  "model": {
+   "F": "x+x^7",
+   "f0": 60,
+   "family": "ip=sqrt2*I*(sin(wt+a)-sin(a)*exp(-wt/XR))",
+   "fs": 1920,
+   "name": "reduced-single-valued-CT",
+   "pickup": "0x1.9000000000000p+4"
+  },
+  "n": 24,
+  "nobs": 24,
+  "numerics": {
+   "sub": 8,
+   "sub_witness": 32
+  }
+ },
+ "digests": {
+  "checker": "S0.5-checker-1",
+  "contract": "6de44f0ccd27dff17f9fac8715b6b2d3dad36c5f06c49554e210ca4888cc7dfe",
+  "inputs": "66ce97b924a798528d7cb528f332b8a79bd3c9cc193d1a0e0738e7daed93bf4b",
+  "model_spec": "31db91daf7cf49bb595e5fbe23f8d710f19d475d4cdc5928359e8fd3ed6e6f55"
+ },
+ "format": "CTDSE01-S0.5-RECEIPT-1",
+ "leaves": {
+  "": {
+   "claim": "ALIVE",
+   "mhi": null,
+   "mlo": null,
+   "unsplit": false
+  }
+ },
+ "proposer": {
+  "iterations": 1,
+  "max_enc": 300,
+  "n_enclosures": 1,
+  "sub": 8
+ },
+ "tree": {
+  "splits": {}
+ },
+ "verdict_claim": "INDETERMINATE",
+ "witnesses": []
+}

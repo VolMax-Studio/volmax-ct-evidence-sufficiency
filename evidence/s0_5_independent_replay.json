@@ -1,0 +1,406 @@
+{
+ "cases": {
+  "case1_certified_trip": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_TRIP",
+   "want": "CERTIFIED_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_TRIP",
+   "n_leaves": 17,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    0.407569346517429,
+    4.666800945623862
+   ],
+   "seconds": 0.9,
+   "pass": true
+  },
+  "case2_certified_no_trip": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_NO_TRIP",
+   "want": "CERTIFIED_NO_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_NO_TRIP",
+   "n_leaves": 28,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    -4.383254181677751,
+    -0.6459038532568115
+   ],
+   "seconds": 1.9,
+   "pass": true
+  },
+  "case3_nonunique_states_one_decision": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_TRIP",
+   "want": "CERTIFIED_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_TRIP",
+   "n_leaves": 54,
+   "n_witnesses_validated": 3,
+   "alive_margin_range": [
+    0.238265004336487,
+    4.7967220940056725
+   ],
+   "seconds": 4.0,
+   "pass": true
+  },
+  "case4a_wide_bounds_not_certified": {
+   "sha256_matches_index": true,
+   "verdict": "INDETERMINATE",
+   "want": "INDETERMINATE",
+   "accepted": true,
+   "anchored": true,
+   "claim": "INDETERMINATE",
+   "n_leaves": 835,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    -0.22771687521840567,
+    2.8010504242494485
+   ],
+   "seconds": 26.2,
+   "pass": true
+  },
+  "case4b_tight_bounds_certified": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_TRIP",
+   "want": "CERTIFIED_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_TRIP",
+   "n_leaves": 394,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    0.145515022844969,
+    1.9959537269333014
+   ],
+   "seconds": 12.8,
+   "pass": true
+  },
+  "case4c_demonstrated_insufficiency": {
+   "sha256_matches_index": true,
+   "verdict": "DEMONSTRATED_CONFLICT",
+   "want": "DEMONSTRATED_CONFLICT",
+   "accepted": true,
+   "anchored": true,
+   "claim": "DEMONSTRATED_CONFLICT",
+   "n_leaves": 885,
+   "n_witnesses_validated": 3,
+   "alive_margin_range": [
+    -0.9470496955672594,
+    5.215442415828798
+   ],
+   "seconds": 19.2,
+   "pass": true
+  },
+  "case7_inconsistent_evidence": {
+   "sha256_matches_index": true,
+   "verdict": "INCONSISTENT_EVIDENCE",
+   "want": "INCONSISTENT_EVIDENCE",
+   "accepted": true,
+   "anchored": true,
+   "claim": "INCONSISTENT_EVIDENCE",
+   "n_leaves": 104,
+   "n_witnesses_validated": 0,
+   "alive_margin_range": null,
+   "seconds": 1.7,
+   "pass": true
+  },
+  "case8a_indeterminate_budget": {
+   "sha256_matches_index": true,
+   "verdict": "INDETERMINATE",
+   "want": "INDETERMINATE",
+   "accepted": true,
+   "anchored": true,
+   "claim": "INDETERMINATE",
+   "n_leaves": 871,
+   "n_witnesses_validated": 0,
+   "alive_margin_range": [
+    -0.16184728707098184,
+    0.36540621691223574
+   ],
+   "seconds": 15.6,
+   "pass": true
+  },
+  "case5a_A_only_not_certified": {
+   "sha256_matches_index": true,
+   "verdict": "INDETERMINATE",
+   "want": "INDETERMINATE",
+   "accepted": true,
+   "anchored": true,
+   "claim": "INDETERMINATE",
+   "n_leaves": 1660,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    0.07069632191317635,
+    0.6981396261601953
+   ],
+   "seconds": 59.8,
+   "pass": true
+  },
+  "case5b_A_plus_L_certified": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_TRIP",
+   "want": "CERTIFIED_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_TRIP",
+   "n_leaves": 1456,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    0.08353083218916753,
+    0.69573048392284
+   ],
+   "seconds": 46.8,
+   "pass": true
+  },
+  "case5c_L_only_ablation": {
+   "sha256_matches_index": true,
+   "verdict": "CERTIFIED_TRIP",
+   "want": "CERTIFIED_TRIP",
+   "accepted": true,
+   "anchored": true,
+   "claim": "CERTIFIED_TRIP",
+   "n_leaves": 761,
+   "n_witnesses_validated": 1,
+   "alive_margin_range": [
+    0.07236924408019763,
+    0.652390943099911
+   ],
+   "seconds": 6.6,
+   "pass": true
+  },
+  "case6_R2_exact_ADC_conflict": {
+   "sha256_matches_index": true,
+   "verdict": "DEMONSTRATED_CONFLICT",
+   "want": "DEMONSTRATED_CONFLICT",
+   "accepted": true,
+   "anchored": true,
+   "claim": "DEMONSTRATED_CONFLICT",
+   "n_leaves": 1,
+   "n_witnesses_validated": 2,
+   "alive_margin_range": null,
+   "seconds": 0.1,
+   "pass": true
+  },
+  "case8b_indeterminate_no_decision_window": {
+   "sha256_matches_index": true,
+   "verdict": "INDETERMINATE",
+   "want": "INDETERMINATE",
+   "accepted": true,
+   "anchored": true,
+   "claim": "INDETERMINATE",
+   "n_leaves": null,
+   "n_witnesses_validated": null,
+   "alive_margin_range": null,
+   "seconds": 0.0,
+   "pass": true
+  }
+ },
+ "controls": {
+  "facts": {
+   "case1_certified_trip: only the saturating CT channel A is declared": true,
+   "case2_certified_no_trip: only the saturating CT channel A is declared": true,
+   "case3: >=2 validated admissible witnesses (3)": true,
+   "case3: every validated state has margin enclosure >= 0": true,
+   "case3: the certified margin lower bound over the ENTIRE admissible domain is >= 0": true,
+   "case3: some pair of validated states differs by >=2% of the declared range in >=2 of (I,XR,alpha,x0)": true,
+   "case3: removing any single witness leaves the decision certified (no unique state is needed)": true,
+   "case3: with every witness removed the checker abstains (non-emptiness is required for a positive certificate)": true,
+   "case4: identical observation record (equal inputs digest)": true,
+   "case4: tight domain strictly inside the wide domain": true,
+   "case4: 4a: no validated negative-margin state -> FAILURE TO CERTIFY, insufficiency NOT demonstrated": true,
+   "case4c: 4c: two validated states with opposite-sign margins -> insufficiency DEMONSTRATED": true,
+   "case5: channel sets A | A+L | L": true,
+   "case5: 5a and 5b share the identical A record and declared bounds": true,
+   "case5: 5a: failure to certify (no validated opposite-sign state), not demonstrated insufficiency": true,
+   "case6: byte-identical to the frozen R2 control receipt": true,
+   "case7: every leaf proven inadmissible (ALIVE=0, unproven=0)": true,
+   "case7: same record as case 4c: the contradiction comes from the declared bound, not the data": true,
+   "case8: 8b structural NO_DECISION_WINDOW; 8a no validated opposite-sign pair": true
+  },
+  "case3_pairwise_separation": [
+   {
+    "pair": [
+     0,
+     1
+    ],
+    "separation": {
+     "I": {
+      "abs": 0.06183326384822507,
+      "frac_of_half_range_or_width": 0.0025763859936760443
+     },
+     "XR": {
+      "abs": 3.0567035763698094,
+      "frac_of_half_range_or_width": 0.3708324096986234
+     },
+     "alpha": {
+      "abs": 0.00025557999501835127,
+      "frac_of_half_range_or_width": 8.135363912514519e-05
+     },
+     "x0": {
+      "abs": 0.2246487407662058,
+      "frac_of_half_range_or_width": 0.2246487407662058
+     }
+    }
+   },
+   {
+    "pair": [
+     0,
+     2
+    ],
+    "separation": {
+     "I": {
+      "abs": 0.03358774169436529,
+      "frac_of_half_range_or_width": 0.0013994892372652203
+     },
+     "XR": {
+      "abs": 4.99231014786432,
+      "frac_of_half_range_or_width": 0.6056558497877189
+     },
+     "alpha": {
+      "abs": 0.0009834204029348648,
+      "frac_of_half_range_or_width": 0.00031303243652901436
+     },
+     "x0": {
+      "abs": 0.02893933434730652,
+      "frac_of_half_range_or_width": 0.02893933434730652
+     }
+    }
+   },
+   {
+    "pair": [
+     1,
+     2
+    ],
+    "separation": {
+     "I": {
+      "abs": 0.09542100554259036,
+      "frac_of_half_range_or_width": 0.003975875230941265
+     },
+     "XR": {
+      "abs": 1.9356065714945103,
+      "frac_of_half_range_or_width": 0.23482344008909553
+     },
+     "alpha": {
+      "abs": 0.0007278404079165135,
+      "frac_of_half_range_or_width": 0.0002316787974038692
+     },
+     "x0": {
+      "abs": 0.19570940641889928,
+      "frac_of_half_range_or_width": 0.19570940641889928
+     }
+    }
+   }
+  ],
+  "case3_leave_one_witness_out": [
+   {
+    "removed": "TRIP",
+    "verdict": "CERTIFIED_TRIP",
+    "validated_left": 2
+   },
+   {
+    "removed": "MIN_MARGIN_STATE",
+    "verdict": "CERTIFIED_TRIP",
+    "validated_left": 2
+   },
+   {
+    "removed": "MAX_MARGIN_STATE",
+    "verdict": "CERTIFIED_TRIP",
+    "validated_left": 2
+   }
+  ],
+  "case3_all_witnesses_removed": "INDETERMINATE",
+  "mutations": {
+   "case1_certified_trip": {
+    "wrong_sign_claim": {
+     "verdict": "CERTIFIED_TRIP",
+     "accepted": false
+    },
+    "witnesses_withheld_claim_kept": {
+     "verdict": "INDETERMINATE",
+     "accepted": false
+    },
+    "one_leaf_removed": {
+     "verdict": "INVALID_RECEIPT",
+     "accepted": false
+    },
+    "ok": true
+   },
+   "case2_certified_no_trip": {
+    "wrong_sign_claim": {
+     "verdict": "CERTIFIED_NO_TRIP",
+     "accepted": false
+    },
+    "witnesses_withheld_claim_kept": {
+     "verdict": "INDETERMINATE",
+     "accepted": false
+    },
+    "one_leaf_removed": {
+     "verdict": "INVALID_RECEIPT",
+     "accepted": false
+    },
+    "ok": true
+   },
+   "case3_nonunique_states_one_decision": {
+    "wrong_sign_claim": {
+     "verdict": "CERTIFIED_TRIP",
+     "accepted": false
+    },
+    "witnesses_withheld_claim_kept": {
+     "verdict": "INDETERMINATE",
+     "accepted": false
+    },
+    "one_leaf_removed": {
+     "verdict": "INVALID_RECEIPT",
+     "accepted": false
+    },
+    "ok": true
+   },
+   "case4b_tight_bounds_certified": {
+    "wrong_sign_claim": {
+     "verdict": "CERTIFIED_TRIP",
+     "accepted": false
+    },
+    "witnesses_withheld_claim_kept": {
+     "verdict": "INDETERMINATE",
+     "accepted": false
+    },
+    "one_leaf_removed": {
+     "verdict": "INVALID_RECEIPT",
+     "accepted": false
+    },
+    "ok": true
+   },
+   "case5b_A_plus_L_certified": {
+    "wrong_sign_claim": {
+     "verdict": "CERTIFIED_TRIP",
+     "accepted": false
+    },
+    "witnesses_withheld_claim_kept": {
+     "verdict": "INDETERMINATE",
+     "accepted": false
+    },
+    "one_leaf_removed": {
+     "verdict": "INVALID_RECEIPT",
+     "accepted": false
+    },
+    "ok": true
+   },
+   "case4b_with_wide_bounds": {
+    "verdict": "INDETERMINATE",
+    "accepted": false,
+    "ok": true
+   },
+   "case1_tampered_observation": {
+    "verdict": "INCONSISTENT_EVIDENCE",
+    "accepted": false,
+    "ok": true
+   }
+  }
+ },
+ "pass": true
+}

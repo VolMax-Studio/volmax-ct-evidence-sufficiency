@@ -1,0 +1,973 @@
+{
+  "pass": true,
+  "count": 13,
+  "results": {
+    "case1_certified_trip": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 15,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 2,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 0
+      },
+      "n_leaves": 17,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        0.407569346517429,
+        4.666800945623862
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.b7cc6cec2c0d2p+4",
+            "0x1.53041f9ba32fbp+3",
+            "0x1.919c7364c7a68p+1",
+            "0x1.9e3fcb1f52ad3p-5",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 2.502899177312219,
+          "mhi": 2.502899177312325,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "CERTIFIED_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 1.23
+    },
+    "case2_certified_no_trip": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 21,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 7,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 1
+      },
+      "n_leaves": 28,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        -4.383254181677751,
+        -0.6459038532568115
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.597b6f67d0cd6p+4",
+            "0x1.712ef3bf578eep+3",
+            "0x1.7cb3f6d863205p+2",
+            "-0x1.ccb137dcba349p-5",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "NO_TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": -2.4921966563366014,
+          "mhi": -2.492196656336516,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "CERTIFIED_NO_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 3.78
+    },
+    "case3_nonunique_states_one_decision": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 38,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 16,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 0
+      },
+      "n_leaves": 54,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        0.238265004336487,
+        4.7967220940056725
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.b7ce65caf3decp+4",
+            "0x1.6a1d7f43f6a39p+3",
+            "0x1.919d5a0a65185p+1",
+            "0x1.8b47bee0b098bp-5",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 2.5025582681578475,
+          "mhi": 2.5025582681579537,
+          "bank": false
+        },
+        {
+          "theta": [
+            "0x1.b6d120ea93575p+4",
+            "0x1.084cfb3f3440bp+3",
+            "0x1.9194fa1488eb9p+1",
+            "0x1.177349a6cccb0p-2",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "MIN_MARGIN_STATE",
+          "inside": true,
+          "ok": true,
+          "mlo": 2.4453949848712364,
+          "mhi": 2.4453949848713425,
+          "bank": false
+        },
+        {
+          "theta": [
+            "0x1.b857f917b5d9dp+4",
+            "0x1.94b8fc1bc90aep+2",
+            "0x1.917d20832915ep+1",
+            "0x1.3c2cf6d9c7ac3p-4",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "MAX_MARGIN_STATE",
+          "inside": true,
+          "ok": true,
+          "mlo": 2.548086206959073,
+          "mhi": 2.548086206959179,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 3,
+      "verdict": "CERTIFIED_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 8.15
+    },
+    "case4a_wide_bounds_not_certified": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 696,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 123,
+        "FRONTIER": 16,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 63
+      },
+      "n_leaves": 835,
+      "n_leaves_unproven": 16,
+      "alive_margin_range": [
+        -0.22771687521840567,
+        2.8010504242494485
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.8f511905a354cp+4",
+            "0x1.71412b004bb85p+4",
+            "0x1.e74a2af4b9153p+1",
+            "0x1.c88cf13689062p-6",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 1.0068144804788446,
+          "mhi": 1.0068144804789503,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "INDETERMINATE",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 27.04
+    },
+    "case4b_tight_bounds_certified": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 238,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 156,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 45
+      },
+      "n_leaves": 394,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        0.145515022844969,
+        1.9959537269333014
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.8f511904bd68fp+4",
+            "0x1.71412b1b916dcp+4",
+            "0x1.e74a2af470984p+1",
+            "0x1.c88cf78d7b07dp-6",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 1.0068144732997408,
+          "mhi": 1.0068144732998465,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "CERTIFIED_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 22.01
+    },
+    "case4c_demonstrated_insufficiency": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 781,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 104,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 28
+      },
+      "n_leaves": 885,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        -0.9470496955672594,
+        5.215442415828798
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.7a8fca16db307p+4",
+            "0x1.b453559712516p+4",
+            "0x1.34d5dadf4a3c1p+2",
+            "-0x1.1283c3b3a2f37p-4",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.12011497567822116,
+          "mhi": 0.12011497567832621,
+          "bank": false
+        },
+        {
+          "theta": [
+            "0x1.793a1d67ae51ep+4",
+            "0x1.dddabcfed3291p+4",
+            "0x1.34c1f1328ef7ap+2",
+            "-0x1.73f16221cbf4ep-5",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "NEG_MARGIN_STATE",
+          "inside": true,
+          "ok": true,
+          "mlo": -0.07531733743845637,
+          "mhi": -0.07531733743835127,
+          "bank": false
+        },
+        {
+          "theta": [
+            "0x1.7c1150de726c1p+4",
+            "0x1.8f777d39a36c9p+4",
+            "0x1.34edfb5d12ad3p+2",
+            "-0x1.65735dd8e1fedp-4",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "POS_MARGIN_STATE",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.3306348544055466,
+          "mhi": 0.33063485440565177,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 3,
+      "verdict": "DEMONSTRATED_CONFLICT",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 24.33
+    },
+    "case7_inconsistent_evidence": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 104,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 0,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 0
+      },
+      "n_leaves": 104,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": null,
+      "witnesses": [],
+      "n_witnesses_validated": 0,
+      "verdict": "INCONSISTENT_EVIDENCE",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 3.31
+    },
+    "case8a_indeterminate_budget": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 706,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 107,
+        "FRONTIER": 58,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 25
+      },
+      "n_leaves": 871,
+      "n_leaves_unproven": 58,
+      "alive_margin_range": [
+        -0.16184728707098184,
+        0.36540621691223574
+      ],
+      "witnesses": [],
+      "n_witnesses_validated": 0,
+      "verdict": "INDETERMINATE",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 15.9
+    },
+    "case5a_A_only_not_certified": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 1151,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 371,
+        "FRONTIER": 138,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 69
+      },
+      "n_leaves": 1660,
+      "n_leaves_unproven": 138,
+      "alive_margin_range": [
+        0.07069632191317635,
+        0.6981396261601953
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.8c5cf56497906p+4",
+            "0x1.9d8317d4c6ec1p+4",
+            "0x1.b367922dcc7abp-2",
+            "0x1.b526413d3d1eap-6",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.40345483057821574,
+          "mhi": 0.40345483057832093,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "INDETERMINATE",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 78.95
+    },
+    "case5b_A_plus_L_certified": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 531,
+        "EXCL_L": 533,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 8,
+        "ALIVE": 384,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 71
+      },
+      "n_leaves": 1456,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        0.08353083218916753,
+        0.69573048392284
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.8c4bf1cc8e694p+4",
+            "0x1.a2bcf382074b3p+4",
+            "0x1.b3303c7d8850bp-2",
+            "-0x1.64be1480bb660p-7",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.392767562601944,
+          "mhi": 0.3927675626020492,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "CERTIFIED_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 57.71
+    },
+    "case5c_L_only_ablation": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 0,
+        "EXCL_L": 407,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 354,
+        "FRONTIER": 0,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 19
+      },
+      "n_leaves": 761,
+      "n_leaves_unproven": 0,
+      "alive_margin_range": [
+        0.07236924408019763,
+        0.652390943099911
+      ],
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.8c2bed820a00ap+4",
+            "0x1.a981be8b4121ap+4",
+            "0x1.b37c7cb9b7ae4p-2",
+            "0x0.0p+0",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "TRIP",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.37741177630277595,
+          "mhi": 0.3774117763028811,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 1,
+      "verdict": "CERTIFIED_TRIP",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 5.3
+    },
+    "case6_R2_exact_ADC_conflict": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "ok",
+        "numerics": "ok"
+      },
+      "digests_claimed_checker": "a01c46a085b807ca3fa013ed497f55f1f419771fd701bfd08ccaff032cd635e6",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "leaf_stats": {
+        "EXCL_A": 0,
+        "EXCL_L": 0,
+        "EXCL_B": 0,
+        "EXCL_EMPTY": 0,
+        "ALIVE": 0,
+        "FRONTIER": 1,
+        "UNRESOLVED": 0,
+        "EXCEPTION": 0,
+        "claims_rejected": 0,
+        "claims_conservative": 0
+      },
+      "n_leaves": 1,
+      "n_leaves_unproven": 1,
+      "alive_margin_range": null,
+      "witnesses": [
+        {
+          "theta": [
+            "0x1.4677f860f771dp+4",
+            "0x1.15e47832f67a9p+4",
+            "0x1.6110517ee528bp+2",
+            "0x1.73ebb959c9afcp-1",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "theta_A (R2, TRIP side)",
+          "inside": true,
+          "ok": true,
+          "mlo": 0.004617081702547086,
+          "mhi": 0.0046170817026084795,
+          "bank": false
+        },
+        {
+          "theta": [
+            "0x1.46c71743e0a35p+4",
+            "0x1.0f59267ea5c0dp+4",
+            "0x1.6113b36efc757p+2",
+            "0x1.739a3b4d0c47cp-1",
+            "0x1.0000000000000p+2",
+            "0x1.0000000000000p-1",
+            "0x0.0p+0"
+          ],
+          "tag": "theta_B (R2, NO_TRIP side)",
+          "inside": true,
+          "ok": true,
+          "mlo": -0.004981584967548638,
+          "mhi": -0.004981584967487243,
+          "bank": false
+        }
+      ],
+      "n_witnesses_validated": 2,
+      "verdict": "DEMONSTRATED_CONFLICT",
+      "claim_matches_verdict": true,
+      "accepted": true,
+      "seconds": 0.1
+    },
+    "case8b_indeterminate_no_decision_window": {
+      "checker_version": "S0.5.1-checker-1",
+      "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchor": {
+        "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+        "anchored": true,
+        "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+      },
+      "flint_version": "0.9.0",
+      "python": "3.12.16",
+      "environment": {
+        "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "python_flint": "0.9.0",
+        "flint_c_library": "3.6.0",
+        "arb_precision_bits": 100,
+        "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+        "float_format": "IEEE-754 binary64 (hex-float contract values)"
+      },
+      "errors": [],
+      "warnings": [],
+      "stages": {
+        "anchor": "ok",
+        "schema": "ok",
+        "digests": "ok",
+        "coverage": "ok",
+        "window": "none"
+      },
+      "digests_claimed_checker": "S0.5-checker-1",
+      "claimed_checker_equals_running_source": false,
+      "coverage_errors": [],
+      "verdict": "INDETERMINATE",
+      "reason": "NO_DECISION_WINDOW",
+      "accepted": true,
+      "claim_matches_verdict": true,
+      "seconds": 0.0
+    }
+  }
+}

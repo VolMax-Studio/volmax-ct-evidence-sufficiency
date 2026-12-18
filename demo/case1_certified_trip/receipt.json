@@ -1,0 +1,292 @@
+{
+ "contract": {
+  "channels": {
+   "A": {
+    "e": "0x1.1a9fbe76c8b44p-3",
+    "z": [
+     "-0x1.d5d76231f777cp-5",
+     "-0x1.e87264f329ee3p+2",
+     "-0x1.db8dc5e6e1125p+3",
+     "-0x1.58c5664bafb66p+4",
+     "-0x1.b696cabc69c77p+4",
+     "-0x1.02c440d9009f8p+5",
+     "-0x1.1e8412f0d25ebp+5",
+     "-0x1.2fe894ff86497p+5",
+     "-0x1.36c2e116f8f3dp+5",
+     "-0x1.30c3e8dfffda1p+5",
+     "-0x1.1ec6eaa765998p+5",
+     "-0x1.016633ecd4521p+5",
+     "-0x1.b6c34b879f917p+4",
+     "-0x1.572c1c9193b13p+4",
+     "-0x1.d67bbaaaea870p+3",
+     "-0x1.d32ae549e4122p+2",
+     "0x1.7f849d6adda6ap-3",
+     "0x1.f40fa2cf9e1abp+2",
+     "0x1.e36bf7d84225ep+3",
+     "0x1.5b0ef6dd9992dp+4",
+     "0x1.baf5198b91ac6p+4",
+     "0x1.038bd6d55b8d8p+5",
+     "0x1.20a28e7313facp+5",
+     "0x1.31b817dbe0841p+5",
+     "0x1.3841e4e899d11p+5",
+     "0x1.324050495b12bp+5",
+     "0x1.1fa61edb253dfp+5",
+     "0x1.02b50743dcc2bp+5",
+     "0x1.b857d264ba4b8p+4",
+     "0x1.5ab2c4381cf1cp+4",
+     "0x1.e0aa763940898p+3",
+     "0x1.e747f5560cdb7p+2",
+     "0x1.0ac5c12a16ccdp-3",
+     "-0x1.e2ae903efcb40p+2",
+     "-0x1.db29a738be55ep+3",
+     "-0x1.58c2c46e856eap+4",
+     "-0x1.b70e5e11a2432p+4",
+     "-0x1.01cc9c9b9aec2p+5",
+     "-0x1.1e56bfc7d5b39p+5",
+     "-0x1.2f90d309e08cap+5",
+     "-0x1.364496ad5576ep+5",
+     "-0x1.2f6c90a08d287p+5",
+     "-0x1.1e32eb99f4b05p+5",
+     "-0x1.00b7ad351cb7ep+5",
+     "-0x1.b5beb371a783fp+4",
+     "-0x1.55dcf94c4e51ap+4",
+     "-0x1.d3eb76b24a57ap+3",
+     "-0x1.d755576877e53p+2",
+     "0x1.c96c412e76c24p-3",
+     "0x1.f8d6a67c381ffp+2",
+     "0x1.e57cf90211befp+3",
+     "0x1.5ca9eb9bbd763p+4",
+     "0x1.bbac33ad252b8p+4",
+     "0x1.03d68c9622267p+5",
+     "0x1.1ff28fb3db3efp+5",
+     "0x1.31d467ed2fc3ep+5",
+     "0x1.385680986b9f5p+5",
+     "0x1.3271feb36357ap+5",
+     "0x1.20ba3d7147f4bp+5",
+     "0x1.0338fdff1f9ffp+5",
+     "0x1.b9e9cbf7444fep+4",
+     "0x1.5a7ba37b096c7p+4",
+     "0x1.df1f3774b5f1ap+3",
+     "0x1.e83fa47588a90p+2",
+     "0x1.a2ff2399ee943p-4"
+    ]
+   }
+  },
+  "decision": "FC_ZP",
+  "domain": {
+   "I": [
+    "0x1.87ae8b830b11fp+4",
+    "0x1.e7ae8b830b11fp+4"
+   ],
+   "XR": [
+    "0x1.c4057f7a30504p+2",
+    "0x1.53041f9ba43c2p+3"
+   ],
+   "alpha": [
+    "0x0.0p+0",
+    "0x1.921fb54442d19p+2"
+   ],
+   "ik": [
+    "0x1.0000000000000p-1",
+    "0x1.0000000000000p-1"
+   ],
+   "kappa": [
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p+2"
+   ],
+   "x0": [
+    "-0x1.999999999999ap-4",
+    "0x1.999999999999ap-4"
+   ],
+   "x0b": [
+    "-0x1.999999999999ap-4",
+    "0x1.999999999999ap-4"
+   ]
+  },
+  "model": {
+   "F": "x+x^7",
+   "f0": 60,
+   "family": "ip=sqrt2*I*(sin(wt+a)-sin(a)*exp(-wt/XR))",
+   "fs": 1920,
+   "name": "reduced-single-valued-CT",
+   "pickup": "0x1.9000000000000p+4"
+  },
+  "n": 64,
+  "nobs": 64,
+  "numerics": {
+   "sub": 8,
+   "sub_witness": 32
+  }
+ },
+ "digests": {
+  "checker": "S0.5-checker-1",
+  "contract": "5b2c2956f772e1f8d2ff103448c93fb2d74b1474adaa35301763eeec798325cb",
+  "inputs": "04b05b262e59f4890af56bd90ae44a6efe5c3356a94bba1e2782801df5cbf37c",
+  "model_spec": "31db91daf7cf49bb595e5fbe23f8d710f19d475d4cdc5928359e8fd3ed6e6f55"
+ },
+ "format": "CTDSE01-S0.5-RECEIPT-1",
+ "leaves": {
+  "00": {
+   "claim": "EXCL_A",
+   "k": 1
+  },
+  "010": {
+   "claim": "EXCL_A",
+   "k": 1
+  },
+  "0110": {
+   "claim": "EXCL_A",
+   "k": 10
+  },
+  "01110": {
+   "claim": "EXCL_A",
+   "k": 10
+  },
+  "0111100": {
+   "claim": "EXCL_A",
+   "k": 12
+  },
+  "01111010": {
+   "claim": "EXCL_A",
+   "k": 1
+  },
+  "01111011": {
+   "claim": "ALIVE",
+   "mhi": "0x1.0a860e6b9d280p+2",
+   "mlo": "0x1.999bae3a1d8bfp-1",
+   "unsplit": false
+  },
+  "0111110": {
+   "claim": "EXCL_A",
+   "k": 4
+  },
+  "01111110": {
+   "claim": "ALIVE",
+   "mhi": "0x1.2ef99ec52c4a9p+2",
+   "mlo": "0x1.4313abfc78871p-2",
+   "unsplit": false
+  },
+  "01111111": {
+   "claim": "EXCL_A",
+   "k": 1
+  },
+  "100000": {
+   "claim": "EXCL_A",
+   "k": 8
+  },
+  "1000010": {
+   "claim": "EXCL_A",
+   "k": 16
+  },
+  "1000011": {
+   "claim": "EXCL_A",
+   "k": 9
+  },
+  "10001": {
+   "claim": "EXCL_A",
+   "k": 6
+  },
+  "1001": {
+   "claim": "EXCL_A",
+   "k": 3
+  },
+  "101": {
+   "claim": "EXCL_A",
+   "k": 1
+  },
+  "11": {
+   "claim": "EXCL_A",
+   "k": 1
+  }
+ },
+ "proposer": {
+  "iterations": 9,
+  "max_enc": 3000,
+  "n_enclosures": 33,
+  "sub": 8
+ },
+ "tree": {
+  "splits": {
+   "": [
+    2,
+    "0x1.921fb54442d19p+1"
+   ],
+   "0": [
+    2,
+    "0x1.921fb54442d19p+0"
+   ],
+   "01": [
+    2,
+    "0x1.2d97c7f3321d3p+1"
+   ],
+   "011": [
+    2,
+    "0x1.5fdbbe9bba776p+1"
+   ],
+   "0111": [
+    2,
+    "0x1.78fdb9effea48p+1"
+   ],
+   "01111": [
+    0,
+    "0x1.b7ae8b830b11fp+4"
+   ],
+   "011110": [
+    2,
+    "0x1.858eb79a20bb0p+1"
+   ],
+   "0111101": [
+    0,
+    "0x1.9fae8b830b11fp+4"
+   ],
+   "011111": [
+    2,
+    "0x1.858eb79a20bb0p+1"
+   ],
+   "0111111": [
+    0,
+    "0x1.cfae8b830b11fp+4"
+   ],
+   "1": [
+    2,
+    "0x1.2d97c7f3321d3p+2"
+   ],
+   "10": [
+    2,
+    "0x1.f6a7a29553860p+1"
+   ],
+   "100": [
+    2,
+    "0x1.c463abeccb2bcp+1"
+   ],
+   "1000": [
+    2,
+    "0x1.ab41b09886feap+1"
+   ],
+   "10000": [
+    0,
+    "0x1.b7ae8b830b11fp+4"
+   ],
+   "100001": [
+    2,
+    "0x1.9eb0b2ee64e82p+1"
+   ]
+  }
+ },
+ "verdict_claim": "CERTIFIED_TRIP",
+ "witnesses": [
+  {
+   "sub": 32,
+   "tag": "TRIP",
+   "theta": [
+    "0x1.b7cc6cec2c0d2p+4",
+    "0x1.53041f9ba32fbp+3",
+    "0x1.919c7364c7a68p+1",
+    "0x1.9e3fcb1f52ad3p-5",
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p-1",
+    "0x0.0p+0"
+   ]
+  }
+ ]
+}

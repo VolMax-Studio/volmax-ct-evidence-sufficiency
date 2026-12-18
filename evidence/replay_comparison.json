@@ -1,0 +1,127 @@
+{
+  "pass": true,
+  "count": 13,
+  "cases": [
+    {
+      "case": "case1_certified_trip",
+      "verdict": "CERTIFIED_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        0.407569346517429,
+        4.666800945623862
+      ]
+    },
+    {
+      "case": "case2_certified_no_trip",
+      "verdict": "CERTIFIED_NO_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        -4.383254181677751,
+        -0.6459038532568115
+      ]
+    },
+    {
+      "case": "case3_nonunique_states_one_decision",
+      "verdict": "CERTIFIED_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        0.238265004336487,
+        4.7967220940056725
+      ]
+    },
+    {
+      "case": "case4a_wide_bounds_not_certified",
+      "verdict": "INDETERMINATE",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 16,
+      "alive_margin_range": [
+        -0.22771687521840567,
+        2.8010504242494485
+      ]
+    },
+    {
+      "case": "case4b_tight_bounds_certified",
+      "verdict": "CERTIFIED_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        0.145515022844969,
+        1.9959537269333014
+      ]
+    },
+    {
+      "case": "case4c_demonstrated_insufficiency",
+      "verdict": "DEMONSTRATED_CONFLICT",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        -0.9470496955672594,
+        5.215442415828798
+      ]
+    },
+    {
+      "case": "case7_inconsistent_evidence",
+      "verdict": "INCONSISTENT_EVIDENCE",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": null
+    },
+    {
+      "case": "case8a_indeterminate_budget",
+      "verdict": "INDETERMINATE",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 58,
+      "alive_margin_range": [
+        -0.16184728707098184,
+        0.36540621691223574
+      ]
+    },
+    {
+      "case": "case5a_A_only_not_certified",
+      "verdict": "INDETERMINATE",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 138,
+      "alive_margin_range": [
+        0.07069632191317635,
+        0.6981396261601953
+      ]
+    },
+    {
+      "case": "case5b_A_plus_L_certified",
+      "verdict": "CERTIFIED_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        0.08353083218916753,
+        0.69573048392284
+      ]
+    },
+    {
+      "case": "case5c_L_only_ablation",
+      "verdict": "CERTIFIED_TRIP",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 0,
+      "alive_margin_range": [
+        0.07236924408019763,
+        0.652390943099911
+      ]
+    },
+    {
+      "case": "case6_R2_exact_ADC_conflict",
+      "verdict": "DEMONSTRATED_CONFLICT",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": 1,
+      "alive_margin_range": null
+    },
+    {
+      "case": "case8b_indeterminate_no_decision_window",
+      "verdict": "INDETERMINATE",
+      "same_margin_range_and_witness_count": true,
+      "unproven_leaves": null,
+      "alive_margin_range": null
+    }
+  ]
+}

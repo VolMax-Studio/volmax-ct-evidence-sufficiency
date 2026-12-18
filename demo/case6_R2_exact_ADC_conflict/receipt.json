@@ -1,0 +1,122 @@
+{
+ "contract": {
+  "channels": {
+   "A": {
+    "codes": [
+     0,
+     92,
+     196,
+     309,
+     426,
+     542,
+     651,
+     750,
+     832,
+     892,
+     925,
+     925,
+     888,
+     814,
+     703,
+     566,
+     413
+    ],
+    "lsb": "0x1.78d4fdf3b645ap-5",
+    "mech": "ADC"
+   }
+  },
+  "decision": "RMS_ZP",
+  "domain": {
+   "I": [
+    "0x1.e000000000000p+3",
+    "0x1.4000000000000p+5"
+   ],
+   "XR": [
+    "0x1.4000000000000p+2",
+    "0x1.e000000000000p+4"
+   ],
+   "alpha": [
+    "0x0.0p+0",
+    "0x1.921fb54442d18p+2"
+   ],
+   "ik": [
+    "0x1.0000000000000p-1",
+    "0x1.0000000000000p-1"
+   ],
+   "kappa": [
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p+2"
+   ],
+   "x0": [
+    "-0x1.999999999999ap-1",
+    "0x1.999999999999ap-1"
+   ],
+   "x0b": [
+    "-0x1.999999999999ap-1",
+    "0x1.999999999999ap-1"
+   ]
+  },
+  "model": {
+   "F": "x+x^7",
+   "f0": 60,
+   "family": "ip=sqrt2*I*(sin(wt+a)-sin(a)*exp(-wt/XR))",
+   "fs": 1920,
+   "name": "reduced-single-valued-CT",
+   "pickup": "0x1.9000000000000p+4"
+  },
+  "n": 16,
+  "nobs": 16,
+  "numerics": {
+   "sub": 8,
+   "sub_witness": 32
+  }
+ },
+ "digests": {
+  "checker": "a01c46a085b807ca3fa013ed497f55f1f419771fd701bfd08ccaff032cd635e6",
+  "contract": "f063e25e1e1331f94b5fdf8d3389a25cb5efb3734f0a8a494a2be0def7486ea2",
+  "inputs": "ca455459fbe2ebdc09fae065744b2a3aad9085dcafe6405bf03efe3e6ac14d88",
+  "model_spec": "31db91daf7cf49bb595e5fbe23f8d710f19d475d4cdc5928359e8fd3ed6e6f55"
+ },
+ "format": "CTDSE01-S0.4-RECEIPT-1",
+ "leaves": {
+  "": {
+   "claim": "FRONTIER",
+   "why": "unevaluated"
+  }
+ },
+ "proposer": {
+  "note": "hand-built test receipt; no proposer"
+ },
+ "tree": {
+  "splits": {}
+ },
+ "verdict_claim": "DEMONSTRATED_CONFLICT",
+ "witnesses": [
+  {
+   "sub": 32,
+   "tag": "theta_A (R2, TRIP side)",
+   "theta": [
+    "0x1.4677f860f771dp+4",
+    "0x1.15e47832f67a9p+4",
+    "0x1.6110517ee528bp+2",
+    "0x1.73ebb959c9afcp-1",
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p-1",
+    "0x0.0p+0"
+   ]
+  },
+  {
+   "sub": 32,
+   "tag": "theta_B (R2, NO_TRIP side)",
+   "theta": [
+    "0x1.46c71743e0a35p+4",
+    "0x1.0f59267ea5c0dp+4",
+    "0x1.6113b36efc757p+2",
+    "0x1.739a3b4d0c47cp-1",
+    "0x1.0000000000000p+2",
+    "0x1.0000000000000p-1",
+    "0x0.0p+0"
+   ]
+  }
+ ]
+}

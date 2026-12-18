@@ -1,0 +1,265 @@
+{
+  "pass": true,
+  "cases": [
+    [
+      "BAND",
+      "included",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "included",
+      "nan",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "included",
+      "half_inf",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "included",
+      "inf_same",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "included",
+      "int",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "included",
+      "sentinel",
+      "no inference"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "nan",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "half_inf",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "inf_same",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "int",
+      "rejected"
+    ],
+    [
+      "BAND",
+      "excluded",
+      "sentinel",
+      "no inference"
+    ],
+    [
+      "BAND",
+      "normal finite controls",
+      "PASS"
+    ],
+    [
+      "ADC",
+      "included",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "included",
+      "nan",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "included",
+      "half_inf",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "included",
+      "inf_same",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "included",
+      "int",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "included",
+      "sentinel",
+      "no inference"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "nan",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "half_inf",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "inf_same",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "int",
+      "rejected"
+    ],
+    [
+      "ADC",
+      "excluded",
+      "sentinel",
+      "no inference"
+    ],
+    [
+      "ADC",
+      "normal finite controls",
+      "PASS"
+    ],
+    [
+      "trajectory G",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "trajectory Y",
+      "reversed",
+      "rejected"
+    ],
+    [
+      "end-to-end malformed G",
+      "INDETERMINATE",
+      "no certificate"
+    ]
+  ],
+  "count": 29,
+  "fault_report": {
+    "checker_version": "S0.5.1-checker-1",
+    "checker_source_sha256": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+    "anchor": {
+      "expected": "4c1417a170ec9e3c508b47203e500f993aedbb6c839ae1865b5a62676157ff8f",
+      "anchored": true,
+      "note": "anchored=True only if the running source equals a digest supplied from OUTSIDE this package"
+    },
+    "flint_version": "0.9.0",
+    "python": "3.12.16",
+    "environment": {
+      "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+      "python_flint": "0.9.0",
+      "flint_c_library": "3.6.0",
+      "arb_precision_bits": 100,
+      "arithmetic": "arb ball arithmetic (FLINT) at 100 bits; python float<->Fraction conversions exact; Fraction exact",
+      "float_format": "IEEE-754 binary64 (hex-float contract values)"
+    },
+    "errors": [],
+    "warnings": [
+      "leaf '00': InvariantError",
+      "leaf '010': InvariantError",
+      "leaf '0110': InvariantError",
+      "leaf '01110': InvariantError",
+      "leaf '0111100': InvariantError",
+      "leaf '01111010': InvariantError",
+      "leaf '01111011': InvariantError",
+      "leaf '0111110': InvariantError",
+      "leaf '01111110': InvariantError",
+      "leaf '01111111': InvariantError",
+      "leaf '100000': InvariantError",
+      "leaf '1000010': InvariantError",
+      "leaf '1000011': InvariantError",
+      "leaf '10001': InvariantError",
+      "leaf '1001': InvariantError",
+      "leaf '101': InvariantError",
+      "leaf '11': InvariantError",
+      "witness: InvariantError"
+    ],
+    "stages": {
+      "anchor": "ok",
+      "schema": "ok",
+      "digests": "ok",
+      "coverage": "ok",
+      "window": "ok",
+      "numerics": "ok"
+    },
+    "digests_claimed_checker": "S0.5-checker-1",
+    "claimed_checker_equals_running_source": false,
+    "coverage_errors": [],
+    "leaf_stats": {
+      "EXCL_A": 0,
+      "EXCL_L": 0,
+      "EXCL_B": 0,
+      "EXCL_EMPTY": 0,
+      "ALIVE": 0,
+      "FRONTIER": 0,
+      "UNRESOLVED": 0,
+      "EXCEPTION": 17,
+      "claims_rejected": 0,
+      "claims_conservative": 0
+    },
+    "n_leaves": 17,
+    "n_leaves_unproven": 17,
+    "alive_margin_range": null,
+    "witnesses": [
+      {
+        "theta": [
+          "0x1.b7cc6cec2c0d2p+4",
+          "0x1.53041f9ba32fbp+3",
+          "0x1.919c7364c7a68p+1",
+          "0x1.9e3fcb1f52ad3p-5",
+          "0x1.0000000000000p+2",
+          "0x1.0000000000000p-1",
+          "0x0.0p+0"
+        ],
+        "tag": "TRIP",
+        "inside": true,
+        "ok": false,
+        "mlo": null,
+        "mhi": null,
+        "bank": false
+      }
+    ],
+    "n_witnesses_validated": 0,
+    "verdict": "INDETERMINATE",
+    "claim_matches_verdict": false,
+    "accepted": false,
+    "seconds": 0.19
+  }
+}

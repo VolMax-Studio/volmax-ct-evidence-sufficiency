@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+python-flint==0.9.0

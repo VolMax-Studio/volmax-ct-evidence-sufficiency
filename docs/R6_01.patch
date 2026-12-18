@@ -1,0 +1,71 @@
+--- S0.5/ctrig/checker.py
++++ S0.5.1/ctrig/checker.py
+@@ -23,7 +23,7 @@
+ import flint
+ from flint import arb,ctx
+ ctx.prec=100
+-CHECKER_VERSION='S0.5-checker-1'     # version identity (a label; NOT a digest and NOT trusted by itself)
++CHECKER_VERSION='S0.5.1-checker-1'     # version identity (a label; NOT a digest and NOT trusted by itself)
+ def environment():
+     """R5-03: exact runtime identity recorded in every checker report (informational; trust comes only from the external source-digest anchor + the documented dependency assumptions)."""
+     return dict(python=sys.version.replace('\n',' '),python_flint=getattr(flint,'__version__','?'),flint_c_library=getattr(flint,'__FLINT_VERSION__','?'),arb_precision_bits=ctx.prec,
+@@ -101,6 +101,12 @@
+         a=2*arb.pi()*h/(64*sub); _TAB[key]=(a.sin(),a.cos(),a)
+     return _TAB[key]
+ # ---------------- observation channels: exact rational bands (R4-01) ----------------
++def _trajectory_pair(lo,hi,what):
++    # R6-01: only the exact loss-of-information sentinel is exempt from finiteness.
++    if isinstance(lo,float) and isinstance(hi,float) and lo == -math.inf and hi == math.inf:
++        return lo,hi
++    return _fo(lo,hi,what)
++
+ class Chan:
+     """Observation channel.  Each observed sample k carries an EXACT closed rational band [lo_k,hi_k] (python Fractions of the contract's floats):
+       BAND : [z-e, z+e]                      (z,e floats; z-e and z+e computed exactly, NOT rounded)
+@@ -127,11 +133,13 @@
+                 s.lof[k]=fdown(s.lo[k]); s.hif[k]=fup(s.hi[k])      # outward float band: used ONLY for conservative tightening, never for inclusion
+     def observed(s,k): return k<len(s.lo) and s.lo[k] is not None
+     def excluded(s,k,yl,yh):
++        _trajectory_pair(yl,yh,'observation exclusion')
+         if not s.observed(k): return False
+         if math.isfinite(yh) and Fraction(yh)<s.lo[k]: return True
+         if math.isfinite(yl) and Fraction(yl)>s.hi[k]: return True
+         return False
+     def included(s,k,yl,yh):
++        _trajectory_pair(yl,yh,'observation inclusion')
+         if not s.observed(k): return True
+         if not (math.isfinite(yl) and math.isfinite(yh)): return False
+         return s.lo[k]<Fraction(yl) and Fraction(yh)<s.hi[k]
+@@ -231,8 +239,8 @@
+                 a,b=r
+         if lost:
+             G.append((-math.inf,math.inf)); Y.append((-math.inf,math.inf)); continue
+-        gl=g_range(xl,xh,a)[0]; gh=g_range(xl,xh,b)[1]; G.append((gl,gh))
+-        yb=ip_ball(P,2*j*sub)-ik*ball(gl,gh); yl,yh=dn(yb),up(yb); Y.append((yl,yh))
++        gl=g_range(xl,xh,a)[0]; gh=g_range(xl,xh,b)[1]; _fo(gl,gh,'trajectory G'); G.append((gl,gh))
++        yb=ip_ball(P,2*j*sub)-ik*ball(gl,gh); yl,yh=dn(yb),up(yb); _fo(yl,yh,'trajectory Y'); Y.append((yl,yh))
+         if chan is not None and chan.excluded(j,yl,yh): return j,G,Y
+     return None,G,Y
+ # ---------------- decision margins (independent re-implementation of the frozen mechanisms) ----------------
+@@ -310,8 +318,10 @@
+         if 'L' in ch and ch['L'].observed(k):
+             lo[k]=max(lo[k],ch['L'].lof[k]); hi[k]=min(hi[k],ch['L'].hif[k])
+         for name,G in (('A',GA),('B',GB)):
+-            if name in ch and G is not None and ch[name].observed(k) and math.isfinite(G[k][0]) and math.isfinite(G[k][1]):
+-                bd=ball(ch[name].lof[k],ch[name].hif[k])+P['ik']*ball(G[k][0],G[k][1]); lo[k]=max(lo[k],dn(bd)); hi[k]=min(hi[k],up(bd))
++            if name in ch and G is not None and ch[name].observed(k):
++                gl,gh=_trajectory_pair(*G[k],'trajectory tightening')
++                if math.isfinite(gl) and math.isfinite(gh):
++                    bd=ball(ch[name].lof[k],ch[name].hif[k])+P['ik']*ball(gl,gh); lo[k]=max(lo[k],dn(bd)); hi[k]=min(hi[k],up(bd))
+         if lo[k]>hi[k]: return dict(status='EXCL_EMPTY',k=k)     # certain emptiness of the tightened enclosure (an exact decision, not an invariant violation)
+         _fo(lo[k],hi[k],'tightened ip enclosure k=%d'%k)
+     m=margin_enclosure(C.dec,n,lo,hi)
+@@ -476,7 +486,7 @@
+     unresolved=stats['FRONTIER']+stats['UNRESOLVED']+stats['EXCEPTION']
+     if nex+stats['ALIVE']+unresolved!=len(lv): return invalid('numerics',['internal accounting error: leaves not all accounted for'])
+     rep['leaf_stats']=stats; rep['n_leaves']=len(lv); rep['n_leaves_unproven']=unresolved
+-    rep['alive_margin_range']=[min(allmlo),max(allmhi)] if alive else None      # reporting only: rigorous enclosure of the decision margin over the union of the ALIVE leaves (every other leaf is proven inadmissible)
++    rep['alive_margin_range']=[min(allmlo),max(allmhi)] if alive else None      # reporting only: rigorous enclosure of the decision margin over the union of the ALIVE leaves (global only if n_leaves_unproven == 0)
+     # witnesses (point admissibility proofs, independent of the tree)
+     wit=[]; bank=witness_bank or []
+     for w in list(rec.get('witnesses',[]))+list(bank):

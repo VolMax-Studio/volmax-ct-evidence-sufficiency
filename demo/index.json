@@ -1,0 +1,67 @@
+[
+  {
+    "case": "case1_certified_trip",
+    "expected": "CERTIFIED_TRIP",
+    "receipt_sha256": "8f19ed0c2e6a36f4b112688671fccd66b11726c0eea34c795b883f79478e27ac"
+  },
+  {
+    "case": "case2_certified_no_trip",
+    "expected": "CERTIFIED_NO_TRIP",
+    "receipt_sha256": "e156970014ebf8c882438101f100e4a901a1661e655711925875b857a0a2e5ce"
+  },
+  {
+    "case": "case3_nonunique_states_one_decision",
+    "expected": "CERTIFIED_TRIP",
+    "receipt_sha256": "06d79216e78e06ddfd89e21b57e3d10fb998e281aef3dcbd35a85af7403b446d"
+  },
+  {
+    "case": "case4a_wide_bounds_not_certified",
+    "expected": "INDETERMINATE",
+    "receipt_sha256": "22fa33436c5875138d6514ef6c18447151c1125ef9954e6d8e5746f9b7fbc4c4"
+  },
+  {
+    "case": "case4b_tight_bounds_certified",
+    "expected": "CERTIFIED_TRIP",
+    "receipt_sha256": "69fbb425513fe8a6733ebf46aad3c77e2654582524e56792d92278e16c8ae1c0"
+  },
+  {
+    "case": "case4c_demonstrated_insufficiency",
+    "expected": "DEMONSTRATED_CONFLICT",
+    "receipt_sha256": "3af19ffab86c3d4bd39da932b3249391b4c0d3bc04b35a558585941337cd5b14"
+  },
+  {
+    "case": "case7_inconsistent_evidence",
+    "expected": "INCONSISTENT_EVIDENCE",
+    "receipt_sha256": "3680510040405997c0ac535990831de7b4ac68f5df0eba3c0c0a3ca644af4704"
+  },
+  {
+    "case": "case8a_indeterminate_budget",
+    "expected": "INDETERMINATE",
+    "receipt_sha256": "5c3278a80a2ca8b11e808dffde6b9def4caa10b44dc9a3f404777dce59506365"
+  },
+  {
+    "case": "case5a_A_only_not_certified",
+    "expected": "INDETERMINATE",
+    "receipt_sha256": "c87cde92c79908ba2c6ca0b6fe3c1a9929cb37721f85b14c74d28a1268138f2f"
+  },
+  {
+    "case": "case5b_A_plus_L_certified",
+    "expected": "CERTIFIED_TRIP",
+    "receipt_sha256": "ea2d7e0045975a7121be429014127fdbb85e391d153d2d05cd471e2f8ccbc908"
+  },
+  {
+    "case": "case5c_L_only_ablation",
+    "expected": "CERTIFIED_TRIP",
+    "receipt_sha256": "ec5bfaaff907abe0e3479ab34bc50784a4acde1168206259648bb57d43933747"
+  },
+  {
+    "case": "case6_R2_exact_ADC_conflict",
+    "expected": "DEMONSTRATED_CONFLICT",
+    "receipt_sha256": "ea1d385f99e9486e915f9aa45a1868fd614a749f2583ef88aa4b11fe491f5110"
+  },
+  {
+    "case": "case8b_indeterminate_no_decision_window",
+    "expected": "INDETERMINATE",
+    "receipt_sha256": "0bc192972481f433661d6870b73a523e8605a718d619ed79a4b8fa88c2306b03"
+  }
+]
