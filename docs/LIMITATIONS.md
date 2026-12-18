@@ -2,7 +2,7 @@
 
 1. **Declared-model scope.** All verdicts hold only for the frozen reduced single-valued CT model, the declared parameter bounds, the stated measurement contract (BAND or ADC), the sampled record and the specified decision rule (FC_ZP, RMS_ZP, ...). Nothing is claimed outside that contract.
 2. **No field data, no hardware.** No real CT, relay or recorded fault data is used.
-3. **Hand proofs.** The soundness arguments (`PROOF_OBLIGATIONS*.md`, `SOUNDNESS_CONTRACT.md`) are hand-written, with limited external review; no formal verification. The checker anchor identifies source, not correctness.
+3. **Hand proofs.** The soundness arguments (`PROOF_OBLIGATIONS*.md`, `SOUNDNESS_CONTRACT.md`) are hand-written, with separate AI-assisted review sessions; no independent human review or formal verification is claimed. The checker anchor identifies source, not correctness.
 4. **INDETERMINATE is not insufficiency.** It may reflect a search or proof budget or an absent decision window. Only DEMONSTRATED_CONFLICT demonstrates insufficiency.
 5. **Illustrative bounds.** The narrower bounds of case 4b are an assumption chosen for the demonstration, not a field-validated range.
 6. **No synergy claim.** In case 5 channel L alone also certifies.

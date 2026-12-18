@@ -4,7 +4,7 @@
 
 **A constructive, model-conditional research demonstration (CT-DSE-01, S0.5.1). Not field validation, not a relay implementation, not an industrial certificate, and not a claim of superiority over any estimator.**
 
-VolMax Studio Lab — private release candidate.
+VolMax Studio Lab — open research showcase.
 
 ## The question
 
@@ -12,7 +12,7 @@ Recent work on physics-informed state estimation for current transformers (CTs) 
 
 > **Is accurate reconstruction of the physical state necessary to establish a correct protection decision?**
 
-For a *declared* reduced CT model, a *declared* measurement contract and a *declared* protection rule, the answer can be checked directly, without reconstructing anything:
+For a *declared* reduced CT model, a *declared* measurement contract and a *declared* protection rule, the answer can be checked directly, without selecting a unique best-fit reconstruction:
 
 - If every physical state that is consistent with the record gives the **same** decision, the decision is determined, even if the state itself is not.
 - If two states that give the **same** record give **opposite** decisions, the record is insufficient, and this is demonstrated by explicit witnesses.
@@ -53,13 +53,13 @@ Three distinct admissible states reproduce the same 65-sample record within the 
 
 ![Figure 2](figures/figure2_distorted_measurement_certified_decision.png)
 
-Only the first 25 samples are observed (12.5 ms). With the declared, narrower parameter bounds the checker certifies a trip with margin ≥ **+0.146 A**. A numerical simulation of one witness shows a maximum primary-minus-secondary difference of about 28.13 A (numerical, not a rigorous bound). The same record with wider bounds (case 4a) is `INDETERMINATE`; the narrower bounds here are an illustrative assumption, not field-validated.
+Only the first 25 samples are observed (12.5 ms). With the declared, narrower parameter bounds the checker certifies a trip with margin ≥ **+0.146 A**. A numerical simulation of one witness shows a maximum primary-minus-secondary difference of about 28.13 A (numerical, not a rigorous bound). The declared decision concerns the maximum over the specified 64-sample horizon; the largest illustrated distortion occurs after the last observation, and no real-time relay performance is established. The same record with wider bounds (case 4a) is `INDETERMINATE`; the narrower bounds here are an illustrative assumption, not field-validated.
 
 ### Figure 3 — Identical ADC record, opposite decisions (case 6)
 
 ![Figure 3](figures/figure3_identical_adc_record_opposite_decisions.png)
 
-The exact quantized record (17 codes, 1 LSB = 46 mA) is reproduced by two admissible states whose RMS_ZP margins are **+4.62 mA** and **−4.98 mA**: opposite decisions from the same record. This is a validated `DEMONSTRATED_CONFLICT`.
+The exact quantized record (17 codes, 1 LSB = 46 mA) is reproduced by two admissible states whose RMS_ZP margins are **+4.62 mA** and **−4.98 mA**: opposite decisions from the same record, very close to the decision threshold. This is a validated `DEMONSTRATED_CONFLICT`.
 
 ### All 13 frozen cases
 
@@ -108,7 +108,7 @@ Across VolMax's P10 work the guiding question is: *when does the available evide
 ## Limitations (summary; full text in `docs/LIMITATIONS.md`)
 
 - Model-conditional: reduced single-valued CT model, declared bounds, sampled data only; no hardware or real CT data.
-- Hand proofs (`docs/PROOF_OBLIGATIONS*.md`) and trust assumptions have had a limited external review; no formal proof review.
+- Hand proofs (`docs/PROOF_OBLIGATIONS*.md`) and trust assumptions have been examined in separate AI-assisted review sessions; no independent human or formal proof review is claimed.
 - No novelty, priority, superiority, coverage, industrial-validation, timing or operational-readiness claim.
 - INDETERMINATE does not prove insufficiency.
 - The full 19-test regression of S0.5 is not claimed for S0.5.1; the targeted S0.5.1 checks are in `tests/`.
@@ -116,6 +116,6 @@ Across VolMax's P10 work the guiding question is: *when does the available evide
 
 ## Provenance and license
 
-See `docs/PROVENANCE.md`. Disposition of the research package: PASS_WITH_LIMITATIONS (`CLOSURE_REPORT.md`). **No license is assigned to this repository yet.** All rights reserved until the authors decide on a license and on public release.
+See `docs/PROVENANCE.md`. Disposition of the research package: PASS_WITH_LIMITATIONS (`CLOSURE_REPORT.md`). Original repository materials are released under the [MIT License](LICENSE). The research used AI-assisted implementation and review; the checked results and limitations are provided for independent reproduction. Dependencies retain their own licenses.
 
 Contact: VolMax Studio Lab d.o.o. — volmax.core@gmail.com — www.volmax-studio.rs
